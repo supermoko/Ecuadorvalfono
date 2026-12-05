@@ -24,11 +24,14 @@ Plugin de WordPress que obliga a que el teléfono del cliente sea un número de 
 - **Probador de números** en la página de ajustes, para comprobar si un número sería aceptado.
 - Compatible con **HPOS** (el almacenamiento de pedidos de alto rendimiento de WooCommerce).
 
+## Descargas
+- **Teléfono Ecuador para WooCommerce 1.1.0:** [descargar zip](https://github.com/supermoko/Ecuadorvalfono/archive/refs/heads/main.zip) · [cómo instalarlo](#instalación)
+
 ## Instalación
 
 ### Opción 1: desde el panel de WordPress (recomendada)
 
-1. Descarga este repositorio como ZIP: botón verde **Code → Download ZIP**.
+1. Descarga el plugin: **[Ecuadorvalfono (zip)](https://github.com/supermoko/Ecuadorvalfono/archive/refs/heads/main.zip)**. No hace falta descomprimirlo.
 2. En WordPress ve a **Plugins → Añadir nuevo → Subir plugin**.
 3. Elige el ZIP descargado y pulsa **Instalar ahora**.
 4. Pulsa **Activar**.
